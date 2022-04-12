@@ -55,15 +55,15 @@
  <br><b>결론</b> : No ❌, 그런데.. querySelector는 realDOM에 접근하는 방법인데, 문제는 없는걸까?
 
 
-  ```
+```
 아래의 블로그를 보니, React에서 document.querySelector를 사용하게되면, 실제 DOM의 요소를 가져오게 됨을 확인
 
 하지만 React는 Virtual DOM을 통해 Real DOM을 그리기 때문에, React가 제어하고있는 Virtual DOM 안에 있는 요소에 접접근하 처리하는 것이 더 적합하다고 판단
 
-  ```
+```
 
-    <br><a href="https://mingule.tistory.com/61">참고 블로그</a>
-
+<br><a href="https://mingule.tistory.com/61">참고 블로그</a>
+---
 </details>
 
 📃 방법 2 📃
