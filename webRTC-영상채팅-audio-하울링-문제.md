@@ -122,5 +122,7 @@ video 태그의 muted 속성값을 본인일 경우 true!
 
 webRTC란 ❓ - <a href="https://github.com/teaming-project-team3/teaming_frontend/wiki/%EA%B7%B8%EB%9E%98%EC%84%9C-webRTC-%EA%B0%80-%EB%AD%90..-%EC%95%BC%3F">WIKI</a>
 
+---
+
 <h3><b>📑참고 문헌📑</b></h3>
 <a href="https://stackoverflow.com/questions/18406193/how-to-avoid-echo-and-noise-in-javascript-for-webrtc">How to avoid echo and noise in javascript for webrtc</a>
