@@ -17,12 +17,15 @@
     </summary>
     <br>접근방법 : stream data의 audio 설정을 변경해본다.
     <br>어떻게? : audio 설정은 true/false의 boolean 값으로 설정이 가능하다. 변경해본다.
+
 > UserSlider.js
+
 ```
  myStream //
           .getAudioTracks()
           .forEach((track) => (track.enabled = false));
 ```
+
 <a href="https://github.com/teaming-project-team3/teaming_frontend/blob/master/src/Components/Organisms/projectRoom/UserSlider.js">상세코드 바로가기(218 ~ 220 lines)</a>
     <br><b>결론</b> : No ❌, 그냥 아무 소리가 안날 뿐
 </details>
