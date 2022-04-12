@@ -4,6 +4,8 @@
 
 > 비디오뷰를 유저들이 들어올때 나갈때 추가, 제거해야하는데.. 어떤 방법으로 해야할까?
 
+![projectRoomCapture](https://user-images.githubusercontent.com/55970155/163008323-a469acb6-2dea-41ac-ac3e-b47c382ec1af.PNG)
+
 ---
 
 <h3><b>🔎 문제 접근 🔎</b></h3>
