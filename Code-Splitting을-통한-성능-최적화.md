@@ -144,7 +144,7 @@ React에서 Code Splitting을 적용하기 위해서는 React 16.6.0+버전을 �
 
 ![lazyVSloadable](https://user-images.githubusercontent.com/55970155/163004685-3320dae3-3c13-4b18-9fba-22ecd0f22a3d.PNG)
 
-<h3><b>참고 문헌</b></h3>
+<h3><b>📑참고 문헌📑</b></h3>
 <a href="https://gloriajun.github.io/frontend/2019/04/11/react-code-splitting.html">
 (React) code splitting을 이용하여 번들된 파일 최적화 하기
 </a>
