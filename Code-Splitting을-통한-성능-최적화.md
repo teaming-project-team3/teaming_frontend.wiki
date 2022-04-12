@@ -4,7 +4,8 @@
 
 > 간헐적인 이미지 엑박현상이 발생하였다.
 
-![xbox](https://t1.daumcdn.net/cfile/tistory/996733495C2DB1BD05)
+![xbox](https://user-images.githubusercontent.com/55970155/163032716-022bc983-5f80-476b-960c-a02a234c2bc9.png)
+
 
 ---
 
