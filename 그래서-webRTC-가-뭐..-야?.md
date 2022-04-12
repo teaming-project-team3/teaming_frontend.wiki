@@ -117,3 +117,8 @@ SDP(Session Description Protocol)는 WebRTC에서 스트리밍 미디어의 해�
 [참고](https://github.com/muaz-khan/WebRTC-Experiment/blob/master/Signaling.md)
 
 시그널링 서버를 제공해주는 솔루션을 쓰는 것도 방법이 될 수 있다고 한다. 아마존의 Kinesis Video Stream 이 대표적인 예이고, 구글의 AppRTC에서는 Google App Engine으로 구현된 시그널링 서버를 확인할 수 있다.
+
+<h3><b>📑참고 문헌📑</b></h3>
+<a href="https://velog.io/@jsw4215/%EB%A6%AC%EC%95%A1%ED%8A%B8-webRTC-recypumx">
+[리액트] webRTC
+</a>
