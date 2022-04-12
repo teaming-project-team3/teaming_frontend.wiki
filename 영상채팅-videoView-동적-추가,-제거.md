@@ -171,7 +171,7 @@ function removeVideo(leavedSocketId) {
 
 ```
 
-<a href="https://github.com/teaming-project-team3/teaming_frontend/blob/master/src/Components/Organisms/projectRoom/UserSlider.js">상세코드 바로가기(59~64, 157~160, 331~340 line)</a>
+<a href="https://github.com/teaming-project-team3/teaming_frontend/blob/master/src/Components/Organisms/projectRoom/UserSlider.js">상세코드 바로가기(59 ~ 64, 157 ~ 160, 331 ~ 340 line)</a>
 
 
 ### **3️⃣ 그런데.! useRef를 이용해서 뷰에 접근해야하는데 useRef를 참여유저 수 만큼 선언해서 사용할 수 있을까?**
