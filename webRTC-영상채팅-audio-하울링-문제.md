@@ -24,7 +24,7 @@
           .forEach((track) => (track.enabled = false));
 ```
 <a href="https://github.com/teaming-project-team3/teaming_frontend/blob/master/src/Components/Organisms/projectRoom/UserSlider.js">상세코드 바로가기(218 ~ 220 lines)</a>
-    <br>결론 : No ❌, 그냥 아무 소리가 안날 뿐
+    <br><b>결론</b> : No ❌, 그냥 아무 소리가 안날 뿐
 </details>
 
 📃 가설 2 - 추측 + 구글링 📃
@@ -37,7 +37,7 @@
     </summary>
     <br>접근방법 : 스택오버플로우에 나온대로, 나의 video 태그에 있는 audio값을 false로 변경해보자.
     <br>태그의 muted 값을 본인일경우를 식별하는 props인 $isMee변수를 이용하여, 본인일경우 true 타인일 경우 false로 두도록 한다.
-    <br>결론 : yes 👌, 오디오 하울링 문제가 깔끔하게 해결되었다.
+    <br><b>결론</b> : yes 👌, 오디오 하울링 문제가 깔끔하게 해결되었다.
 </details>
 
 ---
