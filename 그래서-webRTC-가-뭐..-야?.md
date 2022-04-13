@@ -51,7 +51,9 @@ ICE라는 프레임워크에서 Finding Candidate(후보 찾기)를 한다.
 ![ICE](https://velog.velcdn.com/images%2Fgojaegaebal%2Fpost%2F37951d18-e1af-4b73-a518-6202145e07e1%2Fimage.png)
 
 [Direct Candidate] Local Address : 클라이언트의 사설 주소(Host Candidate), 랜과 무선랜 등 다수 인터페이스가 있으면 모든 주소가 후보가 됨
+<br>
 [Server Reflexive Candidate] Server Reflexive Address : NAT 장비가 매핑한 클라이언트의 공인망 주소로 STUN에 의해 판단한다.
+<br>
 [TURN relay Candidate] Relayed Address : TURN서버가 패킷 릴레이를 위해 할당하는 주소
 
 즉, ICE는 (2개의) peer끼리 P2P 연결을 가능하게 하도록 최적 경로를 찾아주는 프레임워크다.
